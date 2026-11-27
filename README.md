@@ -31,7 +31,7 @@ A modern, responsive, and interactive **Todo List application** built with **Nex
 - 🔎 **Task Filtering** — Filter tasks by All, Active, and Completed.
 - 🧹 **Clear Completed** — Remove all completed tasks at once.
 - 🌙 **Dark & Light Themes** — Switch between themes.
-- 📱 **Responsive Design** — Optimized for desktop and mobile screens.
+- 📱 **Responsive Design** — Optimized for desktop and also for mobile screens.
 
 ---
 
